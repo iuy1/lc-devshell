@@ -1,0 +1,14 @@
+CompileFlags:
+  CompilationDatabase: build/
+
+InlayHints:
+  Enabled: true
+  BlockEnd: true
+  Designators: true
+  ParameterNames: true
+  DeducedTypes: true
+  DefaultArguments: true
+  TypeNameLimit: 20
+
+Hover:
+  ShowAKA: true

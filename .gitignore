@@ -1,0 +1,6 @@
+.direnv
+
+build
+__cmake_systeminformation
+
+__pycache__
